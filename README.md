@@ -1,5 +1,5 @@
 <a id="readme-top"></a>
-## gstack
+## Skills
 
 This repository contains my personal collection of agent skills, including original work and my own takes on popular skills. It's a place to explore, organize, and share practical tools and workflows that boost developer productivity and make everyday engineering tasks simpler.
 
