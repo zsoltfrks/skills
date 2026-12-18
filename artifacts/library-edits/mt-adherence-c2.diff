@@ -1,0 +1,20 @@
+--- a/mattpocock-diagnosing-bugs/SKILL.md
++++ b/mattpocock-diagnosing-bugs/SKILL.md
+@@ -1,5 +1,5 @@
+ ---
+-name: mattpocock-diagnosing-bugs
++name: mattpocock-fixed-diagnosing-bugs
+ description: Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
+ ---
+ 
+@@ -22,6 +22,10 @@
+ Spend disproportionate effort here. **Be aggressive. Be creative. Refuse to give up.**
+ 
+ ### Ways to construct one — try them in roughly this order
++
++A **failing test** is the one to reach for and the rest are fallbacks. Write it at whatever
++seam reaches the bug, and watch it fail before you change any source. Reach for one of the
++others only when no test can reach the bug, and say why it could not.
+ 
+ 1. **Failing test** at whatever seam reaches the bug — unit, integration, e2e.
+ 2. **Curl / HTTP script** against a running dev server.

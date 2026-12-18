@@ -1,0 +1,4 @@
+library,edit_targets,diff_file,files_modified,lines_added,lines_removed,diff_bytes,applies_to
+addyosmani/agent-skills,routing (C1),ad-routing-c1.diff,1,4,1,736,libraries/as-published/addyosmani-agent-skills
+mattpocock/skills,adherence (C2),mt-adherence-c2.diff,1,5,1,923,libraries/as-published/mattpocock-skills
+obra/superpowers,scope (C3),sp-scope-c3.diff,3,12,5,3993,libraries/as-published/obra-superpowers

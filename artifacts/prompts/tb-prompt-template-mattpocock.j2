@@ -1,0 +1,39 @@
+{#
+  Terminal-bench 2.1 prompt template for the mattpocock arms.
+
+  RECONSTRUCTED from the rendered first user message in the archives, not copied from the
+  platform. The platform's own copy lives at /runtime/config/prompt-template.j2 and is not
+  archived with the trials, so THE VARIABLE NAME BELOW IS A GUESS. Before launching, copy the
+  platform's existing mattpocock template and change only the mounted skills directory. Use
+  this file to verify the rendered prompt matches, by the hash in the table below.
+
+  There are two variants in the Terminal-bench archives and they are not interchangeable.
+  Pick the one the control arm used, because the fix run is compared against that arm.
+
+    variant  suffix sha1  arms using it
+    TB       1cd954       tb-DS-cc-MT, tb-glm-cc-MT, tb-glm-oc-MT, tb-qwen-CC-MT, tb-qwen-OC-MT
+    SWE      5418ad       tb_ds_OC_MT          (paper_reruns, supersedes the original)
+    SWE'     5e5eea       tb-glm-OC-MT-rerun   (paper_reruns, supersedes the original)
+
+  The block below is variant SWE (5418ad), for the DS OpenCode cell, which is the recommended
+  cell because C1 is 100.0 there so routing is saturated and any C2 movement is the wording
+  alone. Rendered length is 3029 characters on adaptive-rejection-sampler, suffix sha1
+  5418adca, byte-identical across all 89 trials of that arm.
+
+  For a TB-variant cell instead, replace the whole block after the task text with:
+
+    Important: You must solve this task using ONLY the mattpocock engineering skills
+    available. Do not jump to implementing or fixing the code. Let the skills guide your
+    entire workflow.
+
+  Note the two defects, both of which must be REPRODUCED and not corrected, because the
+  comparison is against an arm that carried them:
+    - mattpocock-diagnose is not installed. The installed skill is mattpocock-diagnosing-bugs.
+    - the prototype ban and the root-cause framing are bug-fix wording on a benchmark where
+      5 of 89 tasks are debugging.
+-#}
+{{ task_description }}
+
+Important: You must solve this issue using ONLY the mattpocock engineering skills. Do not jump to fixing the code. Let the skills guide your entire workflow.
+
+Do NOT use the mattpocock-prototype skill. Start with mattpocock-diagnose to investigate the root cause, then use other skills as needed.

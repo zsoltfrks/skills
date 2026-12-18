@@ -1,0 +1,7 @@
+benchmark,model,harness,edit_targets,compared_against,n_paired_tasks,reference_resolved,edited_resolved,effect_pct_points,gained,lost,mcnemar_exact_p,provenance
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,scope (C3),no library,283,158,184,9.2,52,26,0.004335,computed from per_task_outcomes.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,scope (C3),library as published,283,152,184,11.3,60,28,0.0008465,computed from per_task_outcomes.csv
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,scope (C3),no library,500,411,452,8.2,62,21,7.505e-06,computed from per_task_outcomes.csv
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,scope (C3),library as published,500,451,452,0.2,24,23,1,computed from per_task_outcomes.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,scope (C3),no library,89,,,13.5,16,4,0.0118,"parsed from the study report, per-task file not in this package"
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,scope (C3),library as published,89,,,9.0,15,7,0.1338,"parsed from the study report, per-task file not in this package"

@@ -1,0 +1,71 @@
+benchmark,model,harness,library,tasks_graded,tasks_resolved,source_file
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,addyosmani/agent-skills,283,158,experiment_results/swebenchpro_ds_flash_CH_AD.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,mattpocock/skills,283,162,experiment_results/swebenchpro_ds_flash_CH_MT.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,none,283,158,experiment_results/swebenchpro_ds_flash_CH_NoSkills.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers,283,152,experiment_results/swebenchpro_ds_flash_CH_SP.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers (scope edit),283,184,experiment_results/reruns/swebenchpro_ds_flash_CH_SP_Fix.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,OC-1.18.18,addyosmani/agent-skills,283,162,experiment_results/swebenchpro_ds_flash_OC_AD.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,OC-1.18.18,mattpocock/skills,283,162,experiment_results/swebenchpro_ds_flash_OC_MT.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,OC-1.18.18,none,283,159,experiment_results/swebenchpro_ds_flash_OC_NoSkills.csv
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,OC-1.18.18,obra/superpowers,283,156,experiment_results/swebenchpro_ds_flash_OC_SP.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,CH-2.1.73,addyosmani/agent-skills,283,150,experiment_results/swebenchpro_glm_5.2_CH_AD.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,CH-2.1.73,mattpocock/skills,283,143,experiment_results/swebenchpro_glm_5.2_CH_MT.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,CH-2.1.73,none,283,145,experiment_results/swebenchpro_glm_5.2_CH_NoSkills.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,CH-2.1.73,obra/superpowers,283,133,experiment_results/swebenchpro_glm_5.2_CH_SP.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,OC-1.18.18,addyosmani/agent-skills,283,167,experiment_results/swebenchpro_glm_5.2_OC_AD.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,OC-1.18.18,mattpocock/skills,283,159,experiment_results/swebenchpro_glm_5.2_OC_MT.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,OC-1.18.18,none,283,154,experiment_results/swebenchpro_glm_5.2_OC_NoSkills.csv
+SWE-bench Pro (bug-tagged),GLM-5.2,OC-1.18.18,obra/superpowers,283,145,experiment_results/swebenchpro_glm_5.2_OC_SP.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,CH-2.1.73,addyosmani/agent-skills,283,89,experiment_results/swebenchpro_qwen3.6-35b-a3b_CH_AD.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,CH-2.1.73,mattpocock/skills,283,99,experiment_results/swebenchpro_qwen3.6-35b-a3b_CH_MT.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,CH-2.1.73,none,283,104,experiment_results/swebenchpro_qwen3.6-35b-a3b_CH_NoSKills.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,CH-2.1.73,obra/superpowers,283,103,experiment_results/swebenchpro_qwen3.6-35b-a3b_CH_SP.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,OC-1.18.18,addyosmani/agent-skills,283,115,experiment_results/swebenchpro_qwen3.6-35b-a3b_OC_AD.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,OC-1.18.18,mattpocock/skills,283,110,experiment_results/swebenchpro_qwen3.6-35b-a3b_OC_MT.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,OC-1.18.18,none,283,112,experiment_results/swebenchpro_qwen3.6-35b-a3b_OC_NoSKills.csv
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,OC-1.18.18,obra/superpowers,283,113,experiment_results/swebenchpro_qwen3.6-35b-a3b_OC_SP.csv
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,addyosmani/agent-skills,500,443,experiment_results/swebench-verified_deepseek-v4-CH_AD.csv
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,mattpocock/skills,500,438,experiment_results/swebench-verified_deepseek-v4-CH_MT.csv
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,none,500,411,experiment_results/swebench-verified_deepseek-v4-CH_NoSkills.csv
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers,500,451,experiment_results/swebench-verified_deepseek-v4-CH_SP.csv
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers (scope edit),500,452,experiment_results/reruns/swebench-verified_deepseek-v4-CH_SP_Fix.csv
+SWE-bench Verified,DeepSeek-V4-Flash,OC-1.18.18,addyosmani/agent-skills,500,454,experiment_results/swebench-verified_deepseek-v4-OC_AD.csv
+SWE-bench Verified,DeepSeek-V4-Flash,OC-1.18.18,mattpocock/skills,500,461,experiment_results/swebench-verified_deepseek-v4-OC_MT.csv
+SWE-bench Verified,DeepSeek-V4-Flash,OC-1.18.18,none,500,452,experiment_results/swebench-verified_deepseek-v4-OC_NoSkills.csv
+SWE-bench Verified,DeepSeek-V4-Flash,OC-1.18.18,obra/superpowers,500,455,experiment_results/swebench-verified_deepseek-v4-OC_SP.csv
+SWE-bench Verified,GLM-5.2,CH-2.1.73,addyosmani/agent-skills,500,372,experiment_results/swebench-verified_glm-5.2-CH_AD.csv
+SWE-bench Verified,GLM-5.2,CH-2.1.73,mattpocock/skills,500,381,experiment_results/swebench-verified_glm-5.2-CH_MT.csv
+SWE-bench Verified,GLM-5.2,CH-2.1.73,none,500,332,experiment_results/swebench-verified_glm-5.2-CH_NoSkills.csv
+SWE-bench Verified,GLM-5.2,CH-2.1.73,obra/superpowers,500,373,experiment_results/swebench-verified_glm-5.2-CH_SP.csv
+SWE-bench Verified,GLM-5.2,OC-1.18.18,addyosmani/agent-skills,500,396,experiment_results/swebench-verified_glm-5.2-OC_AD.csv
+SWE-bench Verified,GLM-5.2,OC-1.18.18,mattpocock/skills,500,400,experiment_results/swebench-verified_glm-5.2-OC_MT_confirmed.csv
+SWE-bench Verified,GLM-5.2,OC-1.18.18,none,500,359,experiment_results/swebench-verified_glm-5.2-OC_NoSkills.csv
+SWE-bench Verified,GLM-5.2,OC-1.18.18,obra/superpowers,500,400,experiment_results/swebench-verified_glm-5.2-OC_SP.csv
+SWE-bench Verified,Qwen3.6-35B-A3B,CH-2.1.73,addyosmani/agent-skills,460,299,experiment_results/swebench-verified_qwen3.6-35b-a3b_CH_AD.csv
+SWE-bench Verified,Qwen3.6-35B-A3B,CH-2.1.73,mattpocock/skills,461,271,experiment_results/swebench-verified_qwen3.6-35b-a3b_CH_MT.csv
+SWE-bench Verified,Qwen3.6-35B-A3B,CH-2.1.73,none,492,309,experiment_results/swebench-verified_qwen3.6-35b-a3b_CH_NoSkills.csv
+SWE-bench Verified,Qwen3.6-35B-A3B,CH-2.1.73,obra/superpowers,486,297,experiment_results/swebench-verified_qwen3.6-35b-a3b_CH_SP.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,CH-2.1.73,addyosmani/agent-skills,89,55,experiment_results/terminal-bench-2-1_ds_flash_CH_AD.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,CH-2.1.73,mattpocock/skills,89,58,experiment_results/terminal-bench-2-1_ds_flash_CH_MT.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,CH-2.1.73,none,89,56,experiment_results/reruns/terminal-bench-2-1_ds_flash_CH_NoSkills.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers,89,56,experiment_results/reruns/terminal-bench-2-1_ds_flash_CH_SP.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,OC-1.18.18,addyosmani/agent-skills,89,55,experiment_results/terminal-bench-2-1_ds_flash_OC_AD.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,OC-1.18.18,mattpocock/skills,89,57,experiment_results/reruns/terminal-bench-2-1_ds_flash_OC_MT.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,OC-1.18.18,none,89,55,experiment_results/reruns/terminal-bench-2-1_ds_flash_OC_NoSkills.csv
+Terminal-bench 2.1,DeepSeek-V4-Flash,OC-1.18.18,obra/superpowers,89,55,experiment_results/reruns/terminal-bench-2-1_ds_flash_OC_SP.csv
+Terminal-bench 2.1,GLM-5.2,CH-2.1.73,addyosmani/agent-skills,89,54,experiment_results/terminal-bench-2-1_glm-5.2-CH_AD.csv
+Terminal-bench 2.1,GLM-5.2,CH-2.1.73,mattpocock/skills,89,52,experiment_results/terminal-bench-2-1_glm-5.2-CH_MT.csv
+Terminal-bench 2.1,GLM-5.2,CH-2.1.73,none,89,55,experiment_results/terminal-bench-2-1_glm-5.2-CH_NoSkills.csv
+Terminal-bench 2.1,GLM-5.2,CH-2.1.73,obra/superpowers,89,60,experiment_results/terminal-bench-2-1_glm-5.2-CH_SP.csv
+Terminal-bench 2.1,GLM-5.2,OC-1.18.18,addyosmani/agent-skills,89,55,experiment_results/terminal-bench-2-1_glm-5.2-OC_AD.csv
+Terminal-bench 2.1,GLM-5.2,OC-1.18.18,mattpocock/skills,89,44,experiment_results/reruns/terminal-bench-2-1_glm-5.2-OC_MT.csv
+Terminal-bench 2.1,GLM-5.2,OC-1.18.18,none,89,54,experiment_results/terminal-bench-2-1_glm-5.2-OC_NoSkills.csv
+Terminal-bench 2.1,GLM-5.2,OC-1.18.18,obra/superpowers,89,50,experiment_results/terminal-bench-2-1_glm-5.2-OC_SP.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,addyosmani/agent-skills,89,30,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_CH_AD.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,mattpocock/skills,89,29,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_CH_MT.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,none,89,28,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_CH_NoSkills.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,obra/superpowers,89,35,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_CH_SP.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,OC-1.18.18,addyosmani/agent-skills,89,25,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_OC_AD.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,OC-1.18.18,mattpocock/skills,89,34,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_OC_MT.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,OC-1.18.18,none,89,31,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_OC_NoSkills.csv
+Terminal-bench 2.1,Qwen3.6-35B-A3B,OC-1.18.18,obra/superpowers,89,30,experiment_results/terminal-bench-2-1_qwen3.6-35b-a3b_OC_SP.csv

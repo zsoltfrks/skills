@@ -1,0 +1,19 @@
+--- a/addyosmani-debugging-and-error-recovery/SKILL.md
++++ b/addyosmani-debugging-and-error-recovery/SKILL.md
+@@ -1,5 +1,5 @@
+ ---
+-name: addyosmani-debugging-and-error-recovery
++name: addyosmani-fixed-debugging-and-error-recovery
+ description: Guides systematic root-cause debugging. Use when tests fail, builds break, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need a systematic approach to finding and fixing the root cause rather than guessing.
+ ---
+ 
+@@ -120,6 +120,9 @@
+ 
+ ### Step 4: Fix the Root Cause
+ 
++Before changing source, use the `addyosmani-test-driven-development` skill to write a test
++that fails because of this bug.
++
+ Fix the underlying issue, not the symptom:
+ 
+ ```

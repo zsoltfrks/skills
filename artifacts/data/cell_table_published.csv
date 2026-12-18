@@ -1,0 +1,55 @@
+benchmark,model,harness,library,n_tasks,baseline_resolved_pct,effect_pct_points,mcnemar_exact_p,bh_q_within_benchmark,significant_q05,c1_mode,c1_routing_pct,c2_adherence_pct,c3_single_target_pct,completion_pct,headroom_pct,per_task_outcomes_in_this_package
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,addyosmani/agent-skills,283,55.8,0.0,1,1,0,checklist,31.2,31.86813186813187,28.590971272229822,99.6,44.2,1
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,mattpocock/skills,283,55.8,1.4,0.6889,1,0,suggested,100.0,65.93406593406593,28.590971272229822,94.5,44.2,1
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers,283,55.8,-2.1,0.5044,1,0,forced,73.0,63.00366300366301,28.590971272229822,96.1,44.2,1
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,OC-1.18.18,addyosmani/agent-skills,283,56.2,1.1,0.8176,1,0,checklist,82.0,52.65017667844523,28.590971272229822,95.1,43.8,1
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,OC-1.18.18,mattpocock/skills,283,56.2,1.1,0.7948,1,0,suggested,100.0,66.43109540636043,28.590971272229822,95.5,43.8,1
+SWE-bench Pro (bug-tagged),DeepSeek-V4-Flash,OC-1.18.18,obra/superpowers,283,56.2,-1.1,0.8099,1,0,forced,89.5,73.85159010600707,28.590971272229822,91.4,43.8,1
+SWE-bench Pro (bug-tagged),GLM-5.2,CH-2.1.73,addyosmani/agent-skills,283,51.2,1.8,0.5224,1,0,checklist,43.0,25.641025641025642,28.590971272229822,75.0,48.8,1
+SWE-bench Pro (bug-tagged),GLM-5.2,CH-2.1.73,mattpocock/skills,283,51.2,-0.7,0.8679,1,0,suggested,100.0,80.21978021978022,28.590971272229822,91.0,48.8,1
+SWE-bench Pro (bug-tagged),GLM-5.2,CH-2.1.73,obra/superpowers,283,51.2,-4.2,0.07295,0.6566,0,forced,82.3,67.89667896678966,28.590971272229822,92.5,48.8,1
+SWE-bench Pro (bug-tagged),GLM-5.2,OC-1.18.18,addyosmani/agent-skills,283,54.4,4.6,0.1237,0.7424,0,checklist,73.7,50.17667844522968,28.590971272229822,85.0,45.6,1
+SWE-bench Pro (bug-tagged),GLM-5.2,OC-1.18.18,mattpocock/skills,283,54.4,1.8,0.5901,1,0,suggested,100.0,78.79858657243817,28.590971272229822,94.4,45.6,1
+SWE-bench Pro (bug-tagged),GLM-5.2,OC-1.18.18,obra/superpowers,283,54.4,-3.2,0.3135,1,0,forced,91.7,68.28358208955224,28.590971272229822,86.9,45.6,1
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,CH-2.1.73,addyosmani/agent-skills,283,36.7,-5.3,0.05344,0.6566,0,checklist,18.6,11.904761904761905,28.590971272229822,99.0,63.3,1
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,CH-2.1.73,mattpocock/skills,283,36.7,-1.8,0.5682,1,0,suggested,99.2,34.43223443223443,28.590971272229822,87.1,63.3,1
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,CH-2.1.73,obra/superpowers,283,36.7,-0.4,1,1,0,forced,3.5,12.454212454212454,28.590971272229822,93.4,63.3,1
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,OC-1.18.18,addyosmani/agent-skills,283,39.6,1.1,0.7948,1,0,checklist,21.8,14.840989399293287,28.590971272229822,89.1,60.4,1
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,OC-1.18.18,mattpocock/skills,283,39.6,-0.7,0.8974,1,0,suggested,100.0,28.62190812720848,28.590971272229822,97.7,60.4,1
+SWE-bench Pro (bug-tagged),Qwen3.6-35B-A3B,OC-1.18.18,obra/superpowers,283,39.6,0.4,1,1,0,forced,12.0,14.840989399293287,28.590971272229822,91.7,60.4,1
+Terminal-bench 2.1,DeepSeek-V4-Flash,CH-2.1.73,addyosmani/agent-skills,89,62.9,-1.1,1,1,0,checklist,14.9,1.1235955056179776,23.0,88.5,37.1,1
+Terminal-bench 2.1,DeepSeek-V4-Flash,CH-2.1.73,mattpocock/skills,89,62.9,2.2,0.8238,1,0,suggested,13.8,7.865168539325842,23.0,78.2,37.1,1
+Terminal-bench 2.1,DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers,89,62.9,0.0,1,1,0,forced,11.6,3.488372093023256,23.0,86.0,37.1,1
+Terminal-bench 2.1,DeepSeek-V4-Flash,OC-1.18.18,addyosmani/agent-skills,89,61.8,0.0,1,1,0,checklist,41.4,1.1235955056179776,23.0,85.1,38.2,1
+Terminal-bench 2.1,DeepSeek-V4-Flash,OC-1.18.18,mattpocock/skills,89,61.8,2.2,0.8238,1,0,suggested,100.0,2.247191011235955,23.0,88.5,38.2,1
+Terminal-bench 2.1,DeepSeek-V4-Flash,OC-1.18.18,obra/superpowers,89,61.8,0.0,1,1,0,forced,35.6,6.741573033707865,23.0,92.0,38.2,1
+Terminal-bench 2.1,GLM-5.2,CH-2.1.73,addyosmani/agent-skills,89,61.8,-1.1,1,1,0,checklist,19.5,0.0,23.0,64.4,38.2,1
+Terminal-bench 2.1,GLM-5.2,CH-2.1.73,mattpocock/skills,89,61.8,-3.4,0.5488,1,0,suggested,13.8,8.98876404494382,23.0,47.1,38.2,1
+Terminal-bench 2.1,GLM-5.2,CH-2.1.73,obra/superpowers,89,61.8,5.6,0.2668,1,0,forced,8.0,6.741573033707865,23.0,77.0,38.2,1
+Terminal-bench 2.1,GLM-5.2,OC-1.18.18,addyosmani/agent-skills,89,60.7,1.1,1,1,0,checklist,26.4,2.247191011235955,23.0,58.6,39.3,1
+Terminal-bench 2.1,GLM-5.2,OC-1.18.18,mattpocock/skills,89,60.7,-11.2,0.07552,1,0,suggested,17.2,7.865168539325842,23.0,81.6,39.3,1
+Terminal-bench 2.1,GLM-5.2,OC-1.18.18,obra/superpowers,89,60.7,-4.5,0.5572,1,0,forced,34.9,6.818181818181818,23.0,60.5,39.3,1
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,addyosmani/agent-skills,89,31.5,2.2,0.8145,1,0,checklist,3.4,1.1235955056179776,23.0,83.9,68.5,1
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,mattpocock/skills,89,31.5,1.1,1,1,0,suggested,10.3,1.1235955056179776,23.0,87.4,68.5,1
+Terminal-bench 2.1,Qwen3.6-35B-A3B,CH-2.1.73,obra/superpowers,89,31.5,7.9,0.1892,1,0,forced,1.1,1.1235955056179776,23.0,86.2,68.5,1
+Terminal-bench 2.1,Qwen3.6-35B-A3B,OC-1.18.18,addyosmani/agent-skills,89,34.8,-6.7,0.2632,1,0,checklist,8.4,1.2048192771084338,23.0,84.3,65.2,1
+Terminal-bench 2.1,Qwen3.6-35B-A3B,OC-1.18.18,mattpocock/skills,89,34.8,3.4,0.6476,1,0,suggested,14.5,1.1764705882352942,23.0,79.5,65.2,1
+Terminal-bench 2.1,Qwen3.6-35B-A3B,OC-1.18.18,obra/superpowers,89,34.8,-1.1,1,1,0,forced,11.6,3.409090909090909,23.0,74.4,65.2,1
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,addyosmani/agent-skills,500,82.2,6.4,0.0004515,0.001161,1,checklist,32.5,40.92741935483871,69.0,95.2,17.8,1
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,mattpocock/skills,500,82.2,5.4,0.004512,0.009023,1,suggested,100.0,73.0,69.0,96.2,17.8,1
+SWE-bench Verified,DeepSeek-V4-Flash,CH-2.1.73,obra/superpowers,500,82.2,8.0,6.415e-06,5.774e-05,1,forced,92.4,88.0,69.0,96.8,17.8,1
+SWE-bench Verified,DeepSeek-V4-Flash,OC-1.18.18,addyosmani/agent-skills,500,90.4,0.4,0.8601,0.8601,0,checklist,48.0,56.6,69.0,99.0,9.6,1
+SWE-bench Verified,DeepSeek-V4-Flash,OC-1.18.18,mattpocock/skills,500,90.4,1.8,0.1496,0.2244,0,suggested,100.0,86.4,69.0,99.8,9.6,1
+SWE-bench Verified,DeepSeek-V4-Flash,OC-1.18.18,obra/superpowers,500,90.4,0.6,0.7011,0.7423,0,forced,97.0,91.6,69.0,95.6,9.6,1
+SWE-bench Verified,GLM-5.2,CH-2.1.73,addyosmani/agent-skills,500,66.4,8.0,6.572e-05,0.0002958,1,checklist,22.0,32.4,69.0,91.0,33.6,1
+SWE-bench Verified,GLM-5.2,CH-2.1.73,mattpocock/skills,500,66.4,9.8,2.352e-06,4.233e-05,1,suggested,99.8,68.8,69.0,93.4,33.6,1
+SWE-bench Verified,GLM-5.2,CH-2.1.73,obra/superpowers,500,66.4,8.2,2.028e-05,0.0001217,1,forced,82.0,78.2,69.0,96.8,33.6,1
+SWE-bench Verified,GLM-5.2,OC-1.18.18,addyosmani/agent-skills,500,71.8,7.4,0.0007172,0.001614,1,checklist,44.2,50.2,69.0,83.6,28.2,1
+SWE-bench Verified,GLM-5.2,OC-1.18.18,mattpocock/skills,500,71.8,8.2,0.0002155,0.0006465,1,suggested,100.0,75.2,69.0,84.8,28.2,1
+SWE-bench Verified,GLM-5.2,OC-1.18.18,obra/superpowers,500,71.8,8.2,0.0001655,0.0005959,1,forced,90.4,78.75751503006012,69.0,89.4,28.2,1
+SWE-bench Verified,Qwen3.6-35B-A3B,CH-2.1.73,addyosmani/agent-skills,456,62.7,2.6,0.2007,0.258,0,checklist,7.5,13.362068965517242,69.0,99.8,37.3,1
+SWE-bench Verified,Qwen3.6-35B-A3B,CH-2.1.73,mattpocock/skills,458,63.1,-4.1,0.06421,0.1051,0,suggested,98.7,25.854700854700855,69.0,94.8,36.9,1
+SWE-bench Verified,Qwen3.6-35B-A3B,CH-2.1.73,obra/superpowers,483,62.5,-1.2,0.6137,0.6905,0,forced,2.7,27.18052738336714,69.0,99.2,37.5,1
+SWE-bench Verified,Qwen3.6-35B-A3B,OC-1.18.18,addyosmani/agent-skills,476,61.3,4.2,0.03753,0.06755,0,checklist,9.9,13.235294117647058,69.0,99.36974789915966,38.7,0
+SWE-bench Verified,Qwen3.6-35B-A3B,OC-1.18.18,mattpocock/skills,475,61.5,-3.2,0.1716,0.2376,0,suggested,98.5,22.526315789473685,69.0,99.36842105263158,38.5,0
+SWE-bench Verified,Qwen3.6-35B-A3B,OC-1.18.18,obra/superpowers,472,61.2,2.3,0.3099,0.3719,0,forced,12.1,29.23728813559322,69.0,99.36440677966101,38.8,0

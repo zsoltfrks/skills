@@ -1,0 +1,59 @@
+{
+  "study": "When Skill Libraries Help Coding Agents, replication data",
+  "runs_executed": "June to September 2026",
+  "benchmarks": {
+    "SWE-bench Verified": {
+      "tasks": 500,
+      "grading": "benchmark harness, fail-to-pass and pass-to-pass"
+    },
+    "SWE-bench Pro (bug-tagged)": {
+      "tasks": 283,
+      "grading": "benchmark harness"
+    },
+    "Terminal-bench 2.1": {
+      "tasks": 89,
+      "grading": "pytest cases enumerated by the benchmark report"
+    }
+  },
+  "models": [
+    "GLM-5.2",
+    "Qwen3.6-35B-A3B",
+    "DeepSeek-V4-Flash"
+  ],
+  "motivating_study_model": "a commercial frontier model, under CH on SWE-bench Verified",
+  "harnesses": {
+    "CH": {
+      "kind": "commercial coding harness",
+      "version": "2.1.73"
+    },
+    "OC": {
+      "kind": "open-source coding harness",
+      "name": "OpenCode",
+      "version": "1.18.18"
+    }
+  },
+  "per_task_budget": {
+    "wall_clock": "2 hours",
+    "max_turns": 300
+  },
+  "tooling": {
+    "web_search": "not available under either harness",
+    "tool_environment": "identical across all arms"
+  },
+  "libraries": {
+    "obra/superpowers": "https://github.com/obra/superpowers",
+    "mattpocock/skills": "https://github.com/mattpocock/skills",
+    "addyosmani/agent-skills": "https://github.com/addyosmani/agent-skills"
+  },
+  "conditions": {
+    "c1_routing": "the skill carrying the library's demand for a check is reached and invoked",
+    "c2_adherence": "a test command ran, failed, and did so before the first edit to a source file",
+    "c3_scope": "the task has exactly one grading target",
+    "completion": "the harness end record says the model chose to stop rather than hitting the budget"
+  },
+  "statistics": {
+    "test": "exact McNemar on discordant pairs",
+    "multiplicity": "Benjamini-Hochberg, q=0.05, one family per benchmark"
+  },
+  "naming": "The paper refers to the two harnesses as CH and OC rather than by product name. CH is a commercial harness at version 2.1.73 and OC is OpenCode 1.18.18. The motivating study used a commercial frontier model, also unnamed in the paper. The library files under libraries/ are third-party content and name the ecosystem they were written for, since altering them would misrepresent what the agents read."
+}

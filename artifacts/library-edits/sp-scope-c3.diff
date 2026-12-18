@@ -1,0 +1,80 @@
+--- a/superpowers-systematic-debugging/SKILL.md
++++ b/superpowers-systematic-debugging/SKILL.md
+@@ -1,5 +1,5 @@
+ ---
+-name: systematic-debugging
++name: superpowers-fixed-systematic-debugging
+ description: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+ ---
+ 
+@@ -119,6 +119,10 @@
+    - Keep tracing up until you find the source
+    - Fix at source, not at symptom
+ 
++6. **Enumerate Every Target the Fix Must Satisfy**
++
++   Before proposing any fix, list every behavior the issue and the test plan require the fix to meet, not just the one symptom you reproduced. A bug fix often has several acceptance targets: the reported symptom, the cases it generalizes to, and the existing behavior that must keep working. Write the list down. A fix that passes one target and breaks another is not done. When you later write a check, write one failing test per target, or one test that exercises the whole list. A single reproduction covers one target; it does not certify the fix.
++
+ ### Phase 2: Pattern Analysis
+ 
+ **Find the pattern before fixing:**
+@@ -172,7 +176,7 @@
+ **Fix the root cause, not the symptom:**
+ 
+ 1. **Create Failing Test Case**
+-   - Simplest possible reproduction
++   - One failing test per target from your Phase 1 enumeration
+    - Automated test if possible
+    - One-off test script if no framework
+    - MUST have before fixing
+--- a/superpowers-test-driven-development/SKILL.md
++++ b/superpowers-test-driven-development/SKILL.md
+@@ -1,5 +1,5 @@
+ ---
+-name: test-driven-development
++name: superpowers-fixed-test-driven-development
+ description: Use when implementing any feature or bugfix, before writing implementation code
+ ---
+ 
+@@ -70,7 +70,7 @@
+ 
+ ### RED - Write Failing Test
+ 
+-Write one minimal test showing what should happen.
++First list every behavior the fix must satisfy (the acceptance targets from the issue). Then write a failing test for each target. A bug with one symptom can have several targets: the symptom, the cases it generalizes to, and existing behavior that must keep passing. One test certifies one behavior; a fix with several targets needs a test per target. Name each test for the behavior it certifies.
+ 
+ <Good>
+ ```typescript
+@@ -109,6 +109,7 @@
+ - One behavior
+ - Clear name
+ - Real code (no mocks unless unavoidable)
++- One test per acceptance target
+ 
+ ### Verify RED - Watch It Fail
+ 
+--- a/superpowers-verification-before-completion/SKILL.md
++++ b/superpowers-verification-before-completion/SKILL.md
+@@ -1,5 +1,5 @@
+ ---
+-name: verification-before-completion
++name: superpowers-fixed-verification-before-completion
+ description: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always
+ ---
+ 
+@@ -29,6 +29,7 @@
+ 1. IDENTIFY: What command proves this claim?
+ 2. RUN: Execute the FULL command (fresh, complete)
+ 3. READ: Full output, check exit code, count failures
++3b. If the fix has several acceptance targets, run the full target test set implied by the issue, not only the test you wrote. A passing check on one target does not certify a multi-target fix. Re-read the issue and confirm each target is covered by a passing test.
+ 4. VERIFY: Does output confirm the claim?
+    - If NO: State actual status with evidence
+    - If YES: State claim WITH evidence
+@@ -45,6 +46,7 @@
+ | Linter clean | Linter output: 0 errors | Partial check, extrapolation |
+ | Build succeeds | Build command: exit 0 | Linter passing, logs look good |
+ | Bug fixed | Test original symptom: passes | Code changed, assumed fixed |
++| Bug fixed (several targets) | Each target behavior passes its own check | One reproduction passes |
+ | Regression test works | Red-green cycle verified | Test passes once |
+ | Agent completed | VCS diff shows changes | Agent reports "success" |
+ | Requirements met | Line-by-line checklist | Tests passing |

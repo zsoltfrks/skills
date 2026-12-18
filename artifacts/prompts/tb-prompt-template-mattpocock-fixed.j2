@@ -1,0 +1,29 @@
+{#
+  Terminal-bench 2.1 prompt for the mt-fixed arm (the C2 repair).
+
+  Built to match TWO things at once:
+   - the control arm tb_ds_OC_MT, whose suffix is sha1 5418adca, 296 chars (variant SWE)
+   - the precedent set by the existing MT-fix run on Verified
+     (ds-mt-fixed/DS-verified-MTFixed.tar.gz), which named the RENAMED skill
+
+  The only difference from the control is the skill name on the "Start with" line, because
+  mt-fixed installs mattpocock-fixed-diagnosing-bugs in place of mattpocock-diagnosing-bugs.
+  The control named mattpocock-diagnose, which is installed in neither arm, so this is the
+  one place the two prompts cannot be identical. Everything else is byte-for-byte the control.
+
+  Do NOT add "This is a bug fix, not a feature design." The Verified MT-fix prompt carries it
+  and the Terminal MT control does not, and the control is what this arm is compared against.
+
+  mattpocock-prototype is still banned, as in the control, even though it is the skill the
+  implementation tasks would call for. Reproducing that is the point.
+
+  The jinja variable name is a guess: the platform's /runtime/config/prompt-template.j2 is not
+  archived, only its rendered output. Copy the platform's mattpocock template, change the
+  skills mount to mt-fixed and that one skill name, then check the rendered suffix is
+  309 chars and sha1 b6f8ad8b.
+-#}
+{{ task_description }}
+
+Important: You must solve this issue using ONLY the mattpocock engineering skills. Do not jump to fixing the code. Let the skills guide your entire workflow.
+
+Do NOT use the mattpocock-prototype skill. Start with mattpocock-fixed-diagnosing-bugs to investigate the root cause, then use other skills as needed.
