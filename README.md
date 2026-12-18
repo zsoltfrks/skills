@@ -1,21 +1,21 @@
 <a id="readme-top"></a>
 ## Skills
 
-This repository contains my personal collection of agent skills, including original work and my own takes on popular skills. It's a place to explore, organize, and share practical tools and workflows that boost developer productivity and make everyday engineering tasks simpler.
+This repository contains my personal collection of agent skills, including original work and my own takes on popular skills. It's a place to explore, organize, and share practical tools and workflows that boost developer productivity and simplify everyday engineering tasks.
 
-The goal is to learn from existing ones while adding my own ideas and improvements.
+The goal is to learn from existing ones while adding my own ideas and improvements based on [1] research papers.
 
 <div align="center">
 
-[Install](#install) | [Acknowledgments](#acknowledgments) | [License](#license)
+[Install](#install) | [References](#references) | [License](#license)
 
 </div>
 
 ## Install
 
-## Acknowledgments
+## References
 
-Lauren Tan ([**@poteto**](https://github.com/poteto)), Andrej Karpathy ([**@karpathy**](https://github.com/karpathy)), Matt Pocock ([@mattpocock](https://github.com/mattpocock))
+[1] Thangarajah, K., Chen, B., & Hassan, A. E. (2026). When Skill Libraries Help Coding Agents: Lessons for Practice. [`arXiv`](https://doi.org/10.48550/arXiv.2612.26833)
 
 ## License
 
