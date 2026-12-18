@@ -15,7 +15,7 @@ The goal is to learn from existing ones while adding my own ideas and improvemen
 
 ## References
 
-[1] Thangarajah, K., Chen, B., & Hassan, A. E. (2026). When Skill Libraries Help Coding Agents: Lessons for Practice. [`arXiv`](https://doi.org/10.48550/arXiv.2612.26833)
+[ [**1**](https://arxiv.org/html/2612.26833v1) ] Thangarajah, K., Chen, B., & Hassan, A. E. (2026). *When Skill Libraries Help Coding Agents: Lessons for Practice.*
 
 ## License
 
